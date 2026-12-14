@@ -9,7 +9,6 @@ No account · works offline · Intiface / buttplug.io · end-to-end encrypted re
 
 <p align="center">
 <a href="https://github.com/apxxplug/apxxplug/releases/latest/download/APxxPlug.apk"><b>Download the APK</b></a> ·
-<a href="https://github.com/apxxplug/apxxplug"><b>Source code</b></a> ·
 <a href="https://apxxplug.github.io/"><b>Web controller</b></a>
 </p>
 
